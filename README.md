@@ -1,12 +1,53 @@
-# React + Vite
+# DeskFlow – Support Ticket Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Support Ticket Dashboard to manage and track support tickets.
 
-Currently, two official plugins are available:
+## Features
+- Dashboard with ticket summary cards
+- View all support tickets
+- Filter tickets by status
+- Update ticket status
+- Asynchronous mock API
+- Loading state
+- Error handling with retry functionality
+- Responsive dashboard layout
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- React.js
+- JavaScript
+- Tailwind CSS
+- React Router
+- Lucide React
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository.
+2. Install dependencies:
+
+   npm install
+
+3. Start the development server:
+
+   npm run dev
+
+4. Open the local URL shown in the terminal.
+
+## Error Handling Test
+
+- Select a different status for a ticket.
+- Click Save. The first save attempt will fail.
+- An error message and Retry option will appear.
+- Click Retry.
+- The status will update successfully.
+
+## AI Disclosure
+
+ChatGPT was used for guidance during development and debugging.
+
+## Self-Checks
+- Verified ticket loading.
+- Verified status filters.
+- Verified status updates.
+- Verified first save failure.
+- Verified error message and retry functionality.
+- Verified successful retry and dashboard count updates.
