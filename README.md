@@ -76,3 +76,6 @@ The main functionalities and production build were tested and verified.
 
 ### 5. Dashboard After Status Update
 ![Updated Dashboard](screenshots/Updated-dashboard-cards.png)
+
+### 6.Empty Filter State
+![Empty Filter State](screenshots/No-Data.png)
