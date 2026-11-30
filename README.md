@@ -55,16 +55,16 @@ ChatGPT was used for guidance during development and debugging.
 ## Screenshots
 
 ### 1. Dashboard Overview
-![Dashboard Overview](/workboard/screenshots/Dashboard%20cards.png)
+![Dashboard Overview](screenshots/Dashboard-cards.png)
 
 ### 2. Ticket List & Status Filter
-![Ticket List](/workboard/screenshots/Tickets,filter%20dropdown.png)
+![Ticket List](screenshots/Tickets,filter-dropdown.png)
 
 ### 3. Error Handling
-![Save Error](/workboard/screenshots/Save%20error.png)
+![Save Error](screenshots/Save-error.png)
 
 ### 4. Successful Status Update
-![Status Updated](/workboard/screenshots/Successful%20status%20update.png)
+![Status Updated](screenshots/Successful-status-update.png)
 
 ### 5. Dashboard After Status Update
-![Updated Dashboard](/workboard/screenshots/Updated%20dashboard%20cards.png)
+![Updated Dashboard](screenshots/Updated-dashboard-cards.png)
