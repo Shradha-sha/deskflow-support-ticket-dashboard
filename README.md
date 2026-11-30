@@ -42,7 +42,15 @@ A React-based Support Ticket Dashboard to manage and track support tickets.
 
 ## AI Disclosure
 
-ChatGPT was used for guidance during development and debugging.
+
+## AI Disclosure
+
+ChatGPT was used selectively for guidance on a few implementation details, particularly for dynamically updating dashboard summary cards based on ticket status changes and resolving some code issues.
+
+The ticket data, mock API integration, loading state, status filtering, ticket listing, UI styling, and status change functionality were implemented as part of the development work.
+
+The main functionalities and production build were tested and verified.
+
 
 ## Self-Checks
 - Verified ticket loading.
